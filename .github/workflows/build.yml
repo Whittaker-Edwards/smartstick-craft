@@ -37,7 +37,7 @@ jobs:
     outputs:
       apps: ${{ steps.pick.outputs.apps }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - id: pick
         env:
           WANT: ${{ github.event_name == 'pull_request' && 'wordcraft,pdfcraft,lightcraft' || inputs.apps }}
@@ -68,17 +68,17 @@ jobs:
       matrix:
         app: ${{ fromJson(needs.plan.outputs.apps) }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           path: craft
           persist-credentials: false
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           repository: ${{ matrix.app.repo }}
           ref: ${{ matrix.app.commit }}
           path: src
           persist-credentials: false
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           repository: storytold/craft-fonts
           ref: ${{ matrix.app.craft_fonts }}
@@ -88,7 +88,7 @@ jobs:
         id: i18n
         run: |
           [ -f src/craft-i18n.rev ] && echo "rev=$(tr -d '[:space:]' < src/craft-i18n.rev)" >> "$GITHUB_OUTPUT" || true
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         if: steps.i18n.outputs.rev != ''
         with:
           repository: storytold/craft-i18n
@@ -127,7 +127,7 @@ jobs:
           [ -f craft-fonts/ATTRIBUTION.md ] && cp craft-fonts/ATTRIBUTION.md out/licences/craft-fonts-ATTRIBUTION.md || true
           printf '%s %s %s\n' "${{ matrix.app.repo }}" "${{ matrix.app.tag }}" "${{ matrix.app.commit }}" > out/SOURCE.txt
           ls -la out
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: ${{ matrix.app.id }}-mac
           path: out/
@@ -144,17 +144,17 @@ jobs:
       matrix:
         app: ${{ fromJson(needs.plan.outputs.apps) }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           path: craft
           persist-credentials: false
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           repository: ${{ matrix.app.repo }}
           ref: ${{ matrix.app.commit }}
           path: src
           persist-credentials: false
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           repository: storytold/craft-fonts
           ref: ${{ matrix.app.craft_fonts }}
@@ -165,7 +165,7 @@ jobs:
         shell: bash
         run: |
           [ -f src/craft-i18n.rev ] && echo "rev=$(tr -d '[:space:]' < src/craft-i18n.rev)" >> "$GITHUB_OUTPUT" || true
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         if: steps.i18n.outputs.rev != ''
         with:
           repository: storytold/craft-i18n
@@ -203,7 +203,7 @@ jobs:
           find src -name "*-windows-x64-portable.zip" -exec cp {} out/ \;
           ls out/*.zip
           printf '%s %s %s\n' "${{ matrix.app.repo }}" "${{ matrix.app.tag }}" "${{ matrix.app.commit }}" > out/SOURCE.txt
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: ${{ matrix.app.id }}-windows
           path: out/
