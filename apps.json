@@ -5,54 +5,54 @@
       "id": "wordcraft",
       "name": "WordCraft",
       "repo": "storytold/wordcraft",
-      "tag": "v0.11.0",
-      "commit": "e31f2f06a5f8004ceaa88f68c00b47908e321aa4",
-      "craft_fonts": "bfcbf714e45a3ea8e98f88ab2b7971372a576414",
+      "tag": "v0.19.1",
+      "commit": "5d658dc033f3139926839bffd6ae0eef558c210c",
+      "craft_fonts": "b076417b5880bd4154bd22f00695b1d28c6bea83",
       "priority": true
     },
     {
       "id": "photocraft",
       "name": "PhotoCraft",
       "repo": "storytold/photocraft",
-      "tag": "v0.16.0",
-      "commit": "b1794c6e0608ccfc887213dcf58398977c5cb75e",
-      "craft_fonts": "abb83316d96aa59c1cf64784289e378fe9fa5695",
+      "tag": "v0.23.1",
+      "commit": "45066c48292e92229ada3459a83453439514c83d",
+      "craft_fonts": "b076417b5880bd4154bd22f00695b1d28c6bea83",
       "priority": true
     },
     {
       "id": "filmcraft",
       "name": "FilmCraft",
       "repo": "storytold/filmcraft",
-      "tag": "v0.13.0",
-      "commit": "30536bc5d0ddf690f2181b7b97182db8658a6038",
-      "craft_fonts": "bfcbf714e45a3ea8e98f88ab2b7971372a576414",
+      "tag": "v0.21.0",
+      "commit": "1d72183dba1a424c16404741982472f98e294253",
+      "craft_fonts": "b076417b5880bd4154bd22f00695b1d28c6bea83",
       "priority": true
     },
     {
       "id": "pdfcraft",
       "name": "PDFCraft",
       "repo": "storytold/pdfcraft",
-      "tag": "v0.14.0",
-      "commit": "5a78b223871add8e3883856205cc653d741e0e94",
-      "craft_fonts": "3d9ab3a132ed0eff457e424226a435a901da30d3",
+      "tag": "v0.23.2",
+      "commit": "1955e5635f37405e001a086eb00f06762d3296a7",
+      "craft_fonts": "b076417b5880bd4154bd22f00695b1d28c6bea83",
       "priority": true
     },
     {
       "id": "gridcraft",
       "name": "GridCraft",
       "repo": "storytold/gridcraft",
-      "tag": "v0.12.1",
-      "commit": "f86aec12dabc744b5f75e1033f87bfe685e78481",
-      "craft_fonts": "abb83316d96aa59c1cf64784289e378fe9fa5695",
+      "tag": "v0.20.0",
+      "commit": "fc9fd456b70041e7beced6d295085b83349c3ea3",
+      "craft_fonts": "b076417b5880bd4154bd22f00695b1d28c6bea83",
       "priority": true
     },
     {
       "id": "lightcraft",
       "name": "LightCraft",
       "repo": "storytold/lightcraft",
-      "tag": "v0.14.0",
-      "commit": "03c88c166c054c009db2a47187d59991f6232b85",
-      "craft_fonts": "a71c20e30af613287c504f7e685ca8fad77752bc",
+      "tag": "v0.22.0",
+      "commit": "84fad67b66816941bd8b35adf86f60ec5155413c",
+      "craft_fonts": "b076417b5880bd4154bd22f00695b1d28c6bea83",
       "priority": true
     }
   ]

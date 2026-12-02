@@ -14,12 +14,12 @@ Each app is copyright (c) 2026 ArtCraft Team and that app's contributors. Each o
 
 | App | Upstream | Release we build | Licence |
 |---|---|---|---|
-| WordCraft | [storytold/wordcraft](https://github.com/storytold/wordcraft) | [v0.11.0](https://github.com/storytold/wordcraft/tree/e31f2f06a5f8004ceaa88f68c00b47908e321aa4) | MIT OR Apache-2.0 |
-| PhotoCraft | [storytold/photocraft](https://github.com/storytold/photocraft) | [v0.16.0](https://github.com/storytold/photocraft/tree/b1794c6e0608ccfc887213dcf58398977c5cb75e) | MIT OR Apache-2.0 |
-| FilmCraft | [storytold/filmcraft](https://github.com/storytold/filmcraft) | [v0.13.0](https://github.com/storytold/filmcraft/tree/30536bc5d0ddf690f2181b7b97182db8658a6038) | MIT OR Apache-2.0 |
-| PDFCraft | [storytold/pdfcraft](https://github.com/storytold/pdfcraft) | [v0.14.0](https://github.com/storytold/pdfcraft/tree/5a78b223871add8e3883856205cc653d741e0e94) | MIT OR Apache-2.0 |
-| GridCraft | [storytold/gridcraft](https://github.com/storytold/gridcraft) | [v0.12.1](https://github.com/storytold/gridcraft/tree/f86aec12dabc744b5f75e1033f87bfe685e78481) | MIT OR Apache-2.0 |
-| LightCraft | [storytold/lightcraft](https://github.com/storytold/lightcraft) | [v0.14.0](https://github.com/storytold/lightcraft/tree/03c88c166c054c009db2a47187d59991f6232b85) | MIT OR Apache-2.0 |
+| WordCraft | [storytold/wordcraft](https://github.com/storytold/wordcraft) | [v0.19.1](https://github.com/storytold/wordcraft/tree/5d658dc033f3139926839bffd6ae0eef558c210c) | MIT OR Apache-2.0 |
+| PhotoCraft | [storytold/photocraft](https://github.com/storytold/photocraft) | [v0.23.1](https://github.com/storytold/photocraft/tree/45066c48292e92229ada3459a83453439514c83d) | MIT OR Apache-2.0 |
+| FilmCraft | [storytold/filmcraft](https://github.com/storytold/filmcraft) | [v0.21.0](https://github.com/storytold/filmcraft/tree/1d72183dba1a424c16404741982472f98e294253) | MIT OR Apache-2.0 |
+| PDFCraft | [storytold/pdfcraft](https://github.com/storytold/pdfcraft) | [v0.23.2](https://github.com/storytold/pdfcraft/tree/1955e5635f37405e001a086eb00f06762d3296a7) | MIT OR Apache-2.0 |
+| GridCraft | [storytold/gridcraft](https://github.com/storytold/gridcraft) | [v0.20.0](https://github.com/storytold/gridcraft/tree/fc9fd456b70041e7beced6d295085b83349c3ea3) | MIT OR Apache-2.0 |
+| LightCraft | [storytold/lightcraft](https://github.com/storytold/lightcraft) | [v0.22.0](https://github.com/storytold/lightcraft/tree/84fad67b66816941bd8b35adf86f60ec5155413c) | MIT OR Apache-2.0 |
 
 Each app also bundles third-party material under its own licence. This is mainly fonts under the **SIL Open Font License 1.1**. Some apps also include word lists or hyphenation patterns (public domain, CC0, MIT or BSD-3-Clause). PDFCraft includes the Ocrs OCR models by Robert Knight under **CC BY-SA 4.0**; their licence and credits ship in its `models/` folder. Each app lists this material in its `NOTICE` and `ATTRIBUTION.md`.
 
